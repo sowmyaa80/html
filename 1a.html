@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>math object properties and methods</title>
+</head>
+<body>
+<h2>math object example</h2>
+<p id="output"></p>
+<script>
+//math object properties
+let pivalue = math.PI;//value of 
+let evalue = math.E;//value of Euler's number
+let sqrt2value = math.SQRT2;//square root of 2
+
+//math object methods
+let sqrtresult = math.sqrt(16);
+let powerresult = math.pow(2, 5);
+let absresult = math.abs(-25);
+let roundresult = math.round(4.7);
+let ceiresult = math.round(4.7);
+let floorresult = math.floor(4.8);
+let randomresult = math.random();
+let maxresult = math.max(3,9,4,7,6);//maximum
+let minresult = math.min(3,6,7,8,9);//minimum
+
+//display results
+document.getelementbyId("output").innerHTML = 
+"<b>properties:</b><br>" + 
+"PI: " + pivalue + "<br>" +
+"E: " + evalue + "<br>" + 
+"SQRT2: " + sqrt2value + "<br><br>" + 
+
+"<b>methods:</b><br>" + 
+"square root of 16" " + sqrtresult + "<br>" + 
+"2^5 (power): " + powerresult + "<br>" +
+"absolute of -25: " + absresult + "<br>" +
+"round(4.7): " + roundresult + "<br>" + 
+"ceil(4.2): " + ceilresult + "<br>" + 
+"floor(4.8): " + floorresult + "<br>" +
+"random number (0-1): " + randomresult + "<br>" +
+"max(3,9,2,15,17): " + maxresult + "<br>" + 
+"min(3,9,2,15,7): " + minresult;
+
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Lists Example</title>
+</head>
+<body bgcolor="lavender">
+    <h1>Demonstration of HTML Lists</h1>
+    <h2>1. Ordered List</h2>
+    <ol>
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ol>
+    <h2>2. Unordered List</h2>
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Mango</li>
+    </ul>
+
+    <h2>3. Nested List</h2>
+    <ol>
+        <li>Fruits
+            <ul>
+                <li>Mango</li>
+                <li>Grapes</li>
+            </ul>
+        </li>
+        <li>Vegetables
+            <ul>
+                <li>Carrot</li>
+                <li>Broccoli</li>
+            </ul>
+        </li>
+    </ol>
+
+    <h2>4. Ordered List inside Unordered</h2>
+    <ul>
+        <li>Steps to Prepare Tea:
+            <ol>
+                <li>Boil Water</li>
+                <li>Add Tea leaves</li>
+                <li>Strain and Serve</li>
+            </ol>
+        </li>
+    </ul>
+
+    <h2>5. Definition List</h2>
+    <dl>
+        <dt>CSS</dt>
+        <dd>Used to style HTML elements.</dd>
+        <dt>JavaScript</dt>
+        <dd>Adds interactivity to web pages.</dd>
+    </dl>
+</body>
+</html>
+
